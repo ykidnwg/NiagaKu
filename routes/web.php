@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', fn () => Auth::check()
     ? redirect()->route('dashboard')
-    : redirect()->route('login'));
+    : view('welcome'));
 
 Route::middleware('guest')->group(function () {
     Route::get('/login', [LoginController::class, 'create'])->name('login');
