@@ -37,3 +37,33 @@ if (transactionForm) {
 
     updateTotal();
 }
+
+const catalogForm = document.getElementById('catalog-form');
+
+if (catalogForm) {
+    const checkboxes = Array.from(catalogForm.querySelectorAll('input[name="products[]"]'));
+    const countOutput = document.getElementById('catalog-count');
+    const totalOutput = document.getElementById('catalog-total');
+    const submitButton = document.getElementById('catalog-submit');
+    const rupiah = new Intl.NumberFormat('id-ID');
+
+    const updateCatalogSummary = () => {
+        const selected = checkboxes.filter((checkbox) => checkbox.checked);
+        const total = selected.reduce((sum, checkbox) => sum + Number(checkbox.dataset.price || 0), 0);
+
+        if (countOutput) {
+            countOutput.textContent = `${selected.length} produk dipilih`;
+        }
+
+        if (totalOutput) {
+            totalOutput.textContent = `Total perkiraan Rp${rupiah.format(total)}`;
+        }
+
+        if (submitButton) {
+            submitButton.disabled = selected.length === 0;
+        }
+    };
+
+    checkboxes.forEach((checkbox) => checkbox.addEventListener('change', updateCatalogSummary));
+    updateCatalogSummary();
+}

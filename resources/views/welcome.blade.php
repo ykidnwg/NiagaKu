@@ -17,6 +17,7 @@
             <a class="landing-wordmark" href="{{ url('/') }}">NiagaKu</a>
 
             <nav class="landing-nav" aria-label="Navigasi utama">
+                <a href="{{ route('catalog.index') }}">Katalog</a>
                 <a href="#fitur">Fitur</a>
                 <a href="#cara-kerja">Cara kerja</a>
                 <a href="#tanya-jawab">Tanya jawab</a>
@@ -41,6 +42,7 @@
 
                     <div class="landing-actions landing-enter">
                         <a class="landing-button landing-button--primary" href="{{ route('login') }}">Masuk</a>
+                        <a class="landing-button landing-button--outline" href="{{ route('catalog.index') }}">Lihat katalog</a>
                         <a class="landing-text-link" href="#cara-kerja">Lihat cara kerja</a>
                     </div>
                 </div>

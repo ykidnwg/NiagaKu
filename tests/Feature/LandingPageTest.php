@@ -36,6 +36,8 @@ class LandingPageTest extends TestCase
             ->assertSee('id="cara-kerja"', false)
             ->assertSee('id="tanya-jawab"', false)
             ->assertSee('href="'.route('login').'"', false)
+            ->assertSee('href="'.route('catalog.index').'"', false)
+            ->assertSee('Lihat katalog')
             ->assertSee('Yang penting terlihat, dalam satu pandangan.')
             ->assertSee('Mulai dari transaksi hari ini.')
             ->assertSee('&copy; '.date('Y').' NiagaKu', false);
