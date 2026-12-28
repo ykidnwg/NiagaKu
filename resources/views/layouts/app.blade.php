@@ -12,6 +12,7 @@
             request()->routeIs('dashboard') => 'dashboard',
             request()->routeIs('products.*') => 'products',
             request()->routeIs('transactions.*') => 'transactions',
+            request()->routeIs('imports.*') => 'imports',
             default => '',
         };
     @endphp
@@ -45,10 +46,13 @@
                     >
                         Transaksi
                     </a>
-                    <span class="flex items-center justify-between rounded-lg px-3 py-2 text-sm text-slate-400" aria-disabled="true">
+                    <a
+                        href="{{ route('imports.index') }}"
+                        @if ($current === 'imports') aria-current="page" @endif
+                        class="rounded-lg px-3 py-2 text-sm transition {{ $current === 'imports' ? 'bg-emerald-50 font-semibold text-emerald-800' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900' }}"
+                    >
                         Impor
-                        <span class="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-slate-500">Segera</span>
-                    </span>
+                    </a>
                 </nav>
 
                 <div class="mt-6 border-t border-slate-200 pt-4 lg:mt-auto">

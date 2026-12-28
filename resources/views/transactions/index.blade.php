@@ -10,13 +10,12 @@
     >
         Catat Transaksi
     </a>
-    <span
-        class="hidden items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-2 text-sm text-slate-400 sm:inline-flex"
-        aria-disabled="true"
+    <a
+        href="{{ route('imports.index') }}"
+        class="hidden items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-400 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2 sm:inline-flex"
     >
         Impor CSV
-        <span class="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-slate-500">Segera</span>
-    </span>
+    </a>
 @endsection
 
 @section('content')

@@ -3,6 +3,7 @@
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\CatalogController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\ImportController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\TransactionController;
 use Illuminate\Support\Facades\Auth;
@@ -36,6 +37,12 @@ Route::middleware('auth')->group(function () {
     Route::get('/transaksi/{transaction}/ubah', [TransactionController::class, 'edit'])->name('transactions.edit');
     Route::put('/transaksi/{transaction}', [TransactionController::class, 'update'])->name('transactions.update');
     Route::delete('/transaksi/{transaction}', [TransactionController::class, 'destroy'])->name('transactions.destroy');
+
+    Route::get('/impor', [ImportController::class, 'index'])->name('imports.index');
+    Route::get('/impor/template', [ImportController::class, 'template'])->name('imports.template');
+    Route::post('/impor/pratinjau', [ImportController::class, 'preview'])->name('imports.preview');
+    Route::post('/impor', [ImportController::class, 'store'])->name('imports.store');
+    Route::post('/impor/batal', [ImportController::class, 'cancel'])->name('imports.cancel');
 
     Route::post('/logout', [LoginController::class, 'destroy'])->name('logout');
 });
