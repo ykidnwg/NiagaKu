@@ -1,0 +1,8 @@
+tanggal,nama_produk,jumlah,harga_satuan,id_pesanan,keterangan
+2026-12-30,Celana Chino,1,125000,DEMO-MIX-001,Baris valid
+2026-12-30,Hijab Voal,1,45000,DEMO-MIX-001,
+2026-12-30,Celana Chino,1,125000,SEED-0001,Duplikat pesanan seed
+2026-13-99,Tas Kanvas,1,95000,DEMO-MIX-BAD-DATE,Tanggal salah
+2026-12-30,Produk Fiktif,1,50000,DEMO-MIX-UNKNOWN,Produk tidak ada
+2026-12-30,Kaos Polos Katun,999,75000,DEMO-MIX-STOCK,Stok tidak cukup
+2026-12-30,Celana Chino,0,-1000,DEMO-MIX-INVALID,Nilai salah

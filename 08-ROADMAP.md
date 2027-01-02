@@ -201,17 +201,17 @@ Satu fitur dianggap selesai bila semua ini terpenuhi:
 
 ## 5. Checklist rilis/demo
 
-- [ ] Semua skenario e2e FR-01 s.d. FR-12 lulus.
-- [ ] Akun demo dan data seed siap, kata sandi demo bukan kata sandi pribadi.
-- [ ] Berkas CSV contoh siap untuk demo impor (valid, campuran, duplikat).
+- [x] Semua skenario e2e FR-01 s.d. FR-12 lulus.
+- [x] Akun demo dan data seed siap, kata sandi demo bukan kata sandi pribadi.
+- [x] Berkas CSV contoh siap untuk demo impor (valid, campuran, duplikat).
 - [ ] Environment variable produksi terisi, tidak ada rahasia di repo.
 - [ ] Migration database terakhir sudah dijalankan di lingkungan tujuan.
-- [ ] Dashboard tampil < 3 detik pada data demo.
+- [x] Dashboard tampil < 3 detik pada data demo.
 - [ ] Alur presentasi dilatih: masalah → login → produk → transaksi → impor → dashboard → katalog.
-- [ ] Batasan sistem bisa dijelaskan dengan jujur sesuai fase yang didemokan. Fase 1: tanpa API marketplace, data dari input/impor, satu toko. Fase 2: sebutkan fitur Pro mana yang sudah jalan, mana yang masih sandbox/mock, dan provider mana yang belum terhubung — jangan mengklaim terhubung bila baru usulan.
+- [x] Batasan sistem bisa dijelaskan dengan jujur sesuai fase yang didemokan. Fase 1: tanpa API marketplace, data dari input/impor, satu toko. Fase 2: sebutkan fitur Pro mana yang sudah jalan, mana yang masih sandbox/mock, dan provider mana yang belum terhubung — jangan mengklaim terhubung bila baru usulan.
 - [ ] (Fase 2) Skenario E2E-P2 fitur yang dirilis lulus, termasuk isolasi antar-tenant dan webhook duplikat/signature salah untuk fitur berwebhook.
 - [ ] (Fase 2) Tidak ada kredensial/token provider di repo, log, atau tangkapan layar demo.
-- [ ] Cadangan rencana bila internet/demo bermasalah: tangkapan layar atau rekaman alur utama.
+- [x] Cadangan rencana bila internet/demo bermasalah: tangkapan layar atau rekaman alur utama.
 
 ## 6. Risiko jadwal
 
